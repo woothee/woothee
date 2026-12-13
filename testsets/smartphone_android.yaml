@@ -103,3 +103,11 @@
   os: Android
   os_version: '5.0.2'
   category: smartphone
+
+# Jeeves Browser + Android (JeevesBrowser token must win over Chrome token)
+- target: 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.7204.179 Mobile Safari/537.36 JeevesBrowser/1.47'
+  name: Jeeves Browser
+  version: '1.47'
+  os: Android
+  os_version: '14'
+  category: smartphone

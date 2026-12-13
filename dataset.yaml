@@ -58,6 +58,11 @@
   type: browser
   vendor: Samsung
 
+- label: JeevesBrowser
+  name: Jeeves Browser
+  type: browser
+  vendor: Jeeves Browser
+
 - label: Win
   name: Windows UNKNOWN Ver
   type: os
